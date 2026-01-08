@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(1200px 500px at 20% -20%, rgba(99, 102, 241, 0.12), rgba(255, 255, 255, 0) 60%),
+    radial-gradient(900px 480px at 90% 0%, rgba(168, 85, 247, 0.10), rgba(255, 255, 255, 0) 55%),
+    radial-gradient(1100px 700px at 50% 110%, rgba(34, 211, 238, 0.10), rgba(255, 255, 255, 0) 55%),
+    linear-gradient(180deg, #ffffff, #fafafa);
+  color: #0b1220;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.3s ease;
+}
+
+body::before {
+  content: '';
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='.12'/%3E%3C/svg%3E");
+  opacity: 0.18;
+  mix-blend-mode: overlay;
+}
+
+.dark body {
+  background: 
+    radial-gradient(1400px 600px at 15% -15%, rgba(99, 102, 241, 0.35), rgba(2, 6, 23, 0) 65%),
+    radial-gradient(1000px 550px at 85% 5%, rgba(168, 85, 247, 0.30), rgba(2, 6, 23, 0) 60%),
+    radial-gradient(1200px 750px at 45% 105%, rgba(34, 211, 238, 0.25), rgba(2, 6, 23, 0) 60%),
+    linear-gradient(180deg, #0f172a 0%, #020617 50%, #0a0e1a 100%);
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.dark body::before {
+  opacity: 0.3;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='.08'/%3E%3C/svg%3E");
+}
