@@ -105,7 +105,7 @@ export function Sidebar() {
         }}
       >
         <motion.div
-          className="relative h-10 w-10 overflow-hidden rounded-2xl ring-1 ring-black/10 dark:ring-red/20 shadow-lg"
+          className="relative h-10 w-10 overflow-hidden rounded-2xl ring-1 ring-black/10 dark:ring-white/20 shadow-lg"
           initial={{ scale: 0.98, opacity: 0 }}
           animate={{ scale: 1, opacity: 1 }}
           transition={spring}
