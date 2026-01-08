@@ -88,42 +88,46 @@ export function Sidebar() {
       >
         <div className="flex h-full flex-col">
           {/* Logo */}
-          <AnimatePresence>
-            {!collapsed && (
-              <motion.div
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                exit={{ opacity: 0 }}
-                className="flex h-16 items-center gap-3 border-b border-black/10 px-6 dark:border-white/15 dark:bg-white/5"
-              >
-                <Link
-                  to="/"
-                  className="flex items-center gap-3"
-                  onClick={(e) => {
-                    if (currentPath === '/') e.preventDefault()
-                  }}
-                >
-                  <motion.div
-                    className="relative h-10 w-10 overflow-hidden rounded-2xl ring-1 ring-black/10 dark:ring-white/20 shadow-lg"
-                    initial={{ scale: 0.98, opacity: 0 }}
-                    animate={{ scale: 1, opacity: 1 }}
-                    transition={spring}
-                  >
-                    <div className="absolute inset-0 bg-gradient-to-br from-indigo-500 via-violet-500 to-cyan-400" />
-                    <div className="absolute inset-0 opacity-60 blur-xl bg-gradient-to-br from-indigo-500 via-violet-500 to-cyan-400" />
-                  </motion.div>
-                  <div className="leading-tight">
-                    <div className="text-sm font-bold bg-gradient-to-r from-indigo-600 to-violet-600 bg-clip-text text-transparent dark:from-indigo-400 dark:to-violet-400">
-                      ProjectFlow
-                    </div>
-                    <div className="text-[10px] text-ink-600 dark:text-white/50">
-                      Premium SaaS
-                    </div>
-                  </div>
-                </Link>
-              </motion.div>
-            )}
-          </AnimatePresence>
+          {/* Logo */}
+<AnimatePresence>
+  {!collapsed && (
+    <motion.div
+      initial={{ opacity: 0 }}
+      animate={{ opacity: 1 }}
+      exit={{ opacity: 0 }}
+      className="flex h-16 items-center gap-3 border-b border-black/10 px-6 dark:border-white/15 dark:bg-white/5"
+    >
+      <Link
+        to="/"
+        className="flex items-center gap-3"
+        onClick={(e) => {
+          if (currentPath === '/') e.preventDefault()
+        }}
+      >
+        <motion.div
+          className="relative h-10 w-10 overflow-hidden rounded-2xl ring-1 ring-black/10 dark:ring-red/20 shadow-lg"
+          initial={{ scale: 0.98, opacity: 0 }}
+          animate={{ scale: 1, opacity: 1 }}
+          transition={spring}
+        >
+          {/* UPDATED LOGO GRADIENT */}
+          <div className="absolute inset-0 bg-gradient-to-br from-teal-600 via-cyan-500 to-sky-400" />
+          <div className="absolute inset-0 opacity-60 blur-xl bg-gradient-to-br from-teal-600 via-cyan-500 to-sky-400" />
+        </motion.div>
+
+        <div className="leading-tight">
+          <div className="text-sm font-bold bg-gradient-to-r from-indigo-600 to-violet-600 bg-clip-text text-transparent dark:from-indigo-400 dark:to-violet-400">
+            ProjectFlow
+          </div>
+          <div className="text-[10px] text-ink-600 dark:text-white/50">
+            Premium SaaS
+          </div>
+        </div>
+      </Link>
+    </motion.div>
+  )}
+</AnimatePresence>
+
 
           {/* Navigation */}
           <nav className="flex-1 space-y-1 overflow-y-auto px-3 py-4">

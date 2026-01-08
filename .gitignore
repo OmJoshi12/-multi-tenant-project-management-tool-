@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+.venv/
+venv/
+ENV/
+env/
+.venv/*
+
+# Django
+*.sqlite3
+db.sqlite3
+*.log
+
+# Node
+node_modules/
+/build/
+/dist/
+
+# Environment
+.env
+.env.*
+
+# IDEs
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+.coverage
+
+# Misc
+*.egg-info/
+*.pytest_cache/
