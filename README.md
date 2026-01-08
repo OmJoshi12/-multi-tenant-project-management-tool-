@@ -1,3 +1,8 @@
+# Project Demonstration Video
+Complete walkthrough of the ProjectFlow frontend showcasing UI flows, animations, multi-tenancy behavior, and core features:
+
+https://drive.google.com/file/d/1OEtagURsEnXx1tlo1eKRVDYbr1e_jsek/view?usp=sharing
+
 # ProjectFlow — Multi‑Tenant Project Management (Flagship UI)
 
 ProjectFlow is a production‑minded, organization‑scoped project management app built as a **showcase SaaS dashboard**.
